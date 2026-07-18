@@ -1,0 +1,47 @@
+# =====================================================
+# REI AI ROBOT — .gitignore
+# =====================================================
+
+# --- CREDENTIALS (JANGAN PERNAH DI-PUSH) ---
+.env
+secrets.h
+
+# --- DATA PERSONAL REI ---
+# Memori jangka panjang berisi percakapan pribadi
+long_term_memory.json
+
+# --- AUDIO ---
+# File audio referensi dan temp yang dibuat server
+*.wav
+*.mp3
+rei_*.wav
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# --- ARDUINO / IDE ---
+*.elf
+*.hex
+*.bin
+build/
+.arduino15/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- EDITOR ---
+.vscode/
+.idea/
+*.swp
+*.swo
